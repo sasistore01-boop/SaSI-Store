@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaSI Store | Services & Pricing</title>
+    <meta name="description" content="View our Free Fire services, rank up pricing, account sales, and more.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff1a1a',    
+                        dark: '#050505',       
+                        card: '#121212',       
+                        accent: '#ffb300',     
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-dark text-white font-sans antialiased bg-pattern">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glassmorphism border-b border-white/10 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <i class="fa-solid fa-fire-flame-curved text-primary text-3xl"></i>
+                    <span class="text-3xl font-extrabold text-gradient uppercase ff-font tracking-wider">SaSI Store</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-400 hover:text-white hover:border-b-2 border-transparent hover:border-gray-500 px-3 py-2 transition-all text-sm font-bold uppercase tracking-wide">Home</a>
+                        <a href="services.html" class="text-white border-b-2 border-primary px-3 py-2 text-sm font-bold uppercase tracking-wide">Services</a>
+                        <a href="contact.html" class="text-gray-400 hover:text-white hover:border-b-2 border-transparent hover:border-gray-500 px-3 py-2 transition-all text-sm font-bold uppercase tracking-wide">Contact Us</a>
+                        <a href="contact.html" class="bg-gradient-to-r from-primary to-red-800 hover:from-red-600 hover:to-primary text-white px-6 py-2 rounded-lg text-sm font-bold uppercase transition-all shadow-[0_0_15px_rgba(255,0,0,0.5)]">Order Now</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2 rounded-md transition-colors bg-white/5">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glassmorphism border-b border-white/10 shadow-lg">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" class="text-gray-300 hover:text-white hover:bg-white/5 block px-4 py-3 rounded-lg text-base font-bold transition-all uppercase">Home</a>
+                <a href="services.html" class="text-primary block px-4 py-3 rounded-lg text-base font-bold bg-white/5 uppercase">Services</a>
+                <a href="contact.html" class="text-gray-300 hover:text-white hover:bg-white/5 block px-4 py-3 rounded-lg text-base font-bold transition-all uppercase">Contact Us</a>
+                <a href="contact.html" class="text-center bg-primary block px-4 py-3 mt-4 rounded-lg text-white font-bold uppercase shadow-[0_0_10px_rgba(255,0,0,0.5)]">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <div class="pt-40 pb-20 bg-gaming">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <span class="w-16 h-1 bg-primary mx-auto block mb-6 shadow-[0_0_10px_#ff0000]"></span>
+            <h1 class="text-5xl md:text-7xl font-black text-white uppercase mb-6 drop-shadow-lg ff-font tracking-widest">
+                Our <span class="text-primary">Services</span>
+            </h1>
+            <p class="text-gray-300 max-w-2xl mx-auto text-lg md:text-xl border border-white/10 bg-black/50 p-4 rounded-xl backdrop-blur-sm shadow-xl mt-8">
+                <i class="fa-solid fa-gem text-accent mr-2"></i> Only premium Free Fire services. 100% Trusted.
+            </p>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-32 -mt-10 relative z-20">
+        <!-- Rank Up Category -->
+        <div id="rank-up" class="mb-24">
+            <div class="glowing-border bg-gradient-to-b from-[#1a0505] to-[#0a0202] rounded-2xl overflow-hidden shadow-2xl relative group">
+                <div class="absolute top-0 right-0 p-6 opacity-10 md:opacity-30 group-hover:scale-110 transition-transform duration-700 pointer-events-none text-primary">
+                    <i class="fa-solid fa-ranking-star text-[15rem]"></i>
+                </div>
+                <div class="p-8 md:p-14 border border-white/5 relative z-10 flex flex-col lg:flex-row gap-12 items-center">
+                    
+                    <div class="flex-1 space-y-8 w-full">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-md bg-accent/20 text-accent font-black uppercase tracking-widest text-xs mb-4 border border-accent/40 shadow-[0_0_10px_rgba(255,179,0,0.3)]">
+                                <i class="fa-solid fa-fire"></i> Best Seller
+                            </div>
+                            <h2 class="text-4xl md:text-6xl font-black text-white uppercase tracking-tight ff-font">Rank Up <br/><span class="text-gradient">Store</span></h2>
+                        </div>
+                        
+                        <div class="glassmorphism p-6 rounded-xl border-l-4 border-primary">
+                            <p class="text-[1.3rem] md:text-2xl text-accent font-bold mb-4 leading-relaxed font-sans shadow-black drop-shadow-md">
+                                "විශ්වාසවන්ත ලෙස ඔයාලගෙ එකවුන්ට් එකත් අපට දීලා ඔයාලගෙ එකවුන්ට් එකේ රෑන්ක් අප් කර ගන්න."
+                            </p>
+                            <div class="h-px w-full bg-gradient-to-r from-white/20 to-transparent my-4"></div>
+                            <p class="text-gray-300 font-medium text-lg leading-relaxed flex items-center gap-3">
+                                <i class="fa-solid fa-check-circle text-green-500"></i>
+                                අවුරුද්දක් පලපුරුද්ද හා විශ්වාසය සමඟ සාධාරණ මුදලකට රෑන්ක් අප් කරගන්න.
+                            </p>
+                        </div>
+
+                        <!-- Pricing Table -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-10">
+                            <!-- CS 1 STAR -->
+                            <div class="bg-black/60 p-8 rounded-xl border border-red-900/40 flex flex-col justify-center items-center text-center card-hover hover:border-primary/50 backdrop-blur-sm">
+                                <i class="fa-solid fa-crosshairs text-gray-500 text-3xl mb-4"></i>
+                                <span class="bg-gray-800 text-gray-300 font-black px-4 py-1 rounded-full mb-4 uppercase tracking-wider text-xs border border-gray-600">Clash Squad</span>
+                                <span class="text-4xl font-black text-white mb-2 ff-font tracking-wider">CS - 1 STAR</span>
+                                <div class="w-12 h-1 bg-white/10 my-3"></div>
+                                <span class="text-3xl font-local text-primary font-black drop-shadow-md">Rs. 15</span>
+                            </div>
+                            
+                            <!-- 1BR PTS 1 STAR -->
+                            <div class="bg-black/60 p-8 rounded-xl border border-yellow-900/40 flex flex-col justify-center items-center text-center card-hover hover:border-accent/50 backdrop-blur-sm">
+                                <i class="fa-solid fa-earth-americas text-gray-500 text-3xl mb-4"></i>
+                                <span class="bg-gray-800 text-gray-300 font-black px-4 py-1 rounded-full mb-4 uppercase tracking-wider text-xs border border-gray-600">Battle Royale</span>
+                                <span class="text-4xl font-black text-white mb-2 ff-font tracking-wider">BR PTS - 1 STAR</span>
+                                <div class="w-12 h-1 bg-white/10 my-3"></div>
+                                <span class="text-3xl font-local text-accent font-black drop-shadow-md">Rs. 1.50</span>
+                            </div>
+                        </div>
+                        
+                        <a href="contact.html" class="inline-flex items-center justify-center gap-3 w-full sm:w-auto mt-8 bg-gradient-to-r from-primary to-red-700 hover:from-primary hover:to-primary text-white px-10 py-5 rounded-xl text-xl font-black uppercase transition-all shadow-[0_0_30px_rgba(255,0,0,0.4)] group">
+                            Order Your Boost Now
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-2 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- More Services Section -->
+        <h3 class="text-3xl font-black uppercase mb-10 border-b-2 border-white/10 pb-4 flex items-center gap-4 text-gray-200">
+            <i class="fa-solid fa-layer-group text-primary"></i> Other Premium Services
+        </h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Top Up -->
+            <div class="bg-card p-10 rounded-2xl border border-white/5 card-hover relative overflow-hidden group">
+                <div class="absolute -right-10 -bottom-10 opacity-5 group-hover:opacity-20 transition-opacity duration-500">
+                    <i class="fa-solid fa-gem text-9xl text-cyan-500"></i>
+                </div>
+                <div class="relative z-10 w-full h-full flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-cyan-900/30 rounded-full flex items-center justify-center mb-6 text-cyan-400 border border-cyan-500/30 shadow-[0_0_15px_rgba(6,182,212,0.3)]">
+                            <i class="fa-regular fa-gem text-2xl"></i>
+                        </div>
+                        <h4 class="text-3xl font-black text-white uppercase mb-4 tracking-wide">Diamond <br/> <span class="text-cyan-400">Top Up</span></h4>
+                        <p class="text-gray-400 font-medium leading-relaxed mb-8">Get fast and secure diamond top-ups via Player UID. Safe, reliable, and without login required. Get your weekly/monthly memberships easily!</p>
+                    </div>
+                    <a href="contact.html" class="inline-flex items-center gap-2 text-cyan-400 font-black uppercase hover:text-white transition-colors tracking-widest text-sm bg-cyan-900/20 px-4 py-3 rounded-lg border border-cyan-900/50 w-max">
+                        Contact To Refill <i class="fa-solid fa-chevron-right ml-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Account Sell -->
+            <div class="bg-card p-10 rounded-2xl border border-white/5 card-hover relative overflow-hidden group">
+                <div class="absolute -right-10 -bottom-10 opacity-5 group-hover:opacity-20 transition-opacity duration-500">
+                    <i class="fa-solid fa-store text-9xl text-[#b300ff]"></i>
+                </div>
+                <div class="relative z-10 w-full h-full flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-[#b300ff]/10 rounded-full flex items-center justify-center mb-6 text-[#b300ff] border border-[#b300ff]/30 shadow-[0_0_15px_rgba(179,0,255,0.3)]">
+                            <i class="fa-solid fa-user-shield text-2xl"></i>
+                        </div>
+                        <h4 class="text-3xl font-black text-white uppercase mb-4 tracking-wide">Account <br/> <span class="text-[#b300ff]">Trading</span></h4>
+                        <p class="text-gray-400 font-medium leading-relaxed mb-8">Buy premium loaded accounts or sell your own safely. We act as a trusted middleman ensuring zero scams.</p>
+                    </div>
+                    <a href="contact.html" class="inline-flex items-center gap-2 text-[#b300ff] font-black uppercase hover:text-white transition-colors tracking-widest text-sm bg-[#b300ff]/10 px-4 py-3 rounded-lg border border-[#b300ff]/30 w-max">
+                        View Catalog <i class="fa-solid fa-chevron-right ml-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#050505] py-16 border-t border-red-900/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
+            <div class="flex items-center gap-3 mb-6">
+                <i class="fa-solid fa-fire-flame-curved text-primary text-2xl"></i>
+                <h3 class="text-3xl font-extrabold text-white uppercase tracking-widest ff-font">SaSI <span class="text-primary">Store</span></h3>
+            </div>
+            <p class="text-gray-500 mb-8 max-w-sm mx-auto text-center font-medium">Fast & Secure Rank Boosting Service! Trusted by all our customers.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="https://wa.me/94703597328" class="w-12 h-12 rounded-full bg-card border border-white/10 flex items-center justify-center text-gray-400 hover:text-white hover:bg-green-600 hover:border-green-500 transition-all duration-300">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                </a>
+                <a href="https://discord.gg/D6F5XGHqjM" class="w-12 h-12 rounded-full bg-card border border-white/10 flex items-center justify-center text-gray-400 hover:text-white hover:bg-[#5865F2] hover:border-[#5865F2] transition-all duration-300">
+                    <i class="fa-brands fa-discord text-xl"></i>
+                </a>
+            </div>
+            <div class="w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent mb-8"></div>
+            <p class="text-sm text-gray-600 uppercase tracking-widest font-bold">&copy; 2024 SaSI Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
